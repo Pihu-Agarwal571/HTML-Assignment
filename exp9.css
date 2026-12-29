@@ -1,0 +1,113 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f0f4fa;
+}
+
+/* Header */
+header {
+    background-color: #102f55;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #204d78;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Welcome Section */
+.welcome {
+    padding: 20px;
+    color: #204d78;
+}
+
+/* Course Cards */
+.courses {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    gap: 20px;
+    margin: 20px;
+}
+
+/* Individual Card */
+.card {
+    background-color: white;
+    padding: 15px;
+    width: 30%;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px gray;
+    text-align: left;
+}
+
+/* Course Images */
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 8px;
+    display: block;
+}
+
+/* Card Hover */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Course Price */
+.card h4 {
+    color: brown;
+}
+
+/* Enroll Button */
+button {
+    background-color: #e5ad00;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #204d78;
+}
+
+/* Footer */
+footer {
+    background-color: #102f55;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .courses {
+        flex-direction: column;
+    }
+
+    .card {
+        width: auto;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+}
